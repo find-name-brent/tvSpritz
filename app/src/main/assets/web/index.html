@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#12152A">
+<title>tvSpritz</title>
+<link rel="preload" href="fonts/literata.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.2-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><rect x="6.5" y="5" width="4" height="14" rx="1.2"/><rect x="13.5" y="5" width="4" height="14" rx="1.2"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="M14.5 6 8.5 12l6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9.5 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M6 12h12" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M6 12h12M12 6v12" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+  <symbol id="i-books" viewBox="0 0 24 24"><path d="M5 4.5h3v15H5zM10 4.5h3v15h-3zM15.2 5.3l2.9-.8 3.8 14.5-2.9.8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h9M17 7h3M4 17h3M11 17h9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="15" cy="7" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="9" cy="17" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-follow" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+</svg>
+
+<header id="top">
+  <span id="conn" class="conn" role="status"><i></i><span>Connecting to TV</span></span>
+  <div id="bookTitle"><span class="t">tvSpritz</span><span class="a"></span></div>
+  <label class="chapterPick hidden" id="chapterPick">
+    <select id="chapterSel" aria-label="Chapter"></select>
+  </label>
+  <div id="readOn" class="seg" role="radiogroup" aria-label="Read on">
+    <button type="button" role="radio" data-v="tv">TV</button>
+    <button type="button" role="radio" data-v="tablet">Tablet</button>
+    <button type="button" role="radio" data-v="both">Both</button>
+  </div>
+  <button id="btnLibrary" class="tool"><svg><use href="#i-books"/></svg><span>Library</span></button>
+  <button id="btnSettings" class="tool"><svg><use href="#i-sliders"/></svg><span data-tablet="Display">TV display</span></button>
+</header>
+
+<main id="page" tabindex="-1">
+  <section id="empty">
+    <div class="emptyMirror" aria-hidden="true"><span>re</span><b>a</b><span>d</span></div>
+    <h1>Add a book to start reading</h1>
+    <p id="install" class="install hidden">To read offline, tap Share, then Add to Home Screen. Do that before adding books: the home-screen copy keeps its own.</p>
+    <p data-tablet="Choose an EPUB, PDF or text file. It’s saved on this tablet, along with your place in it.">Choose an EPUB, PDF or text file. It's saved on the TV, along with your place in it.</p>
+    <label class="primary"><input class="fileInput" type="file" accept=".epub,.pdf,.txt,application/epub+zip,application/pdf,text/plain" multiple>Add a book</label>
+    <p class="status uploadStatus"></p>
+  </section>
+  <article id="text"></article>
+</main>
+
+<button id="follow" class="follow hidden"><svg><use href="#i-follow"/></svg><span>Back to where the TV is</span></button>
+
+<footer id="console">
+  <div id="mirror" aria-live="off" title="What the TV is showing">
+    <div class="reticle"></div>
+    <i class="tick t"></i><i class="tick b"></i>
+    <div class="word" id="mirrorWord"><span class="l"></span><b class="p"></b><span class="r"></span></div>
+    <div class="idle" id="mirrorIdle">Nothing on the TV yet</div>
+  </div>
+
+  <div id="controls">
+    <div class="skips">
+      <div class="skip" role="group" aria-label="Sentence">
+        <button data-jump="-1" data-unit="sentence" aria-label="Previous sentence"><svg><use href="#i-prev"/></svg></button>
+        <span>Sentence</span>
+        <button data-jump="1" data-unit="sentence" aria-label="Next sentence"><svg><use href="#i-next"/></svg></button>
+      </div>
+      <div class="skip" role="group" aria-label="Paragraph">
+        <button data-jump="-1" data-unit="paragraph" aria-label="Previous paragraph"><svg><use href="#i-prev"/></svg></button>
+        <span>Paragraph</span>
+        <button data-jump="1" data-unit="paragraph" aria-label="Next paragraph"><svg><use href="#i-next"/></svg></button>
+      </div>
+      <div class="skip" role="group" aria-label="Chapter">
+        <button data-jump="-1" data-unit="chapter" aria-label="Previous chapter"><svg><use href="#i-prev"/></svg></button>
+        <span>Chapter</span>
+        <button data-jump="1" data-unit="chapter" aria-label="Next chapter"><svg><use href="#i-next"/></svg></button>
+      </div>
+    </div>
+
+    <button id="btnPlay" class="play" aria-label="Play"><svg><use href="#i-play"/></svg></button>
+
+    <div class="speed" role="group" aria-label="Reading speed">
+      <button id="wpmDown" aria-label="Slower"><svg><use href="#i-minus"/></svg></button>
+      <div class="wpm"><b id="wpmValue">300</b><span>words a minute</span></div>
+      <button id="wpmUp" aria-label="Faster"><svg><use href="#i-plus"/></svg></button>
+    </div>
+  </div>
+
+  <div id="scrubRow">
+    <span id="posLabel">0%</span>
+    <div class="track">
+      <div id="ticks" aria-hidden="true"></div>
+      <input id="scrub" type="range" min="0" max="0" value="0" aria-label="Position in book">
+    </div>
+    <span id="chapterLabel"></span>
+  </div>
+</footer>
+
+<div id="scrim" class="scrim hidden"></div>
+
+<aside id="library" class="drawer hidden" aria-label="Library">
+  <div class="drawerHead"><h2>Library</h2><button class="close">Done</button></div>
+  <label class="addBook"><input class="fileInput" type="file" accept=".epub,.pdf,.txt,application/epub+zip,application/pdf,text/plain" multiple><svg><use href="#i-plus"/></svg>Add a book</label>
+  <p class="status uploadStatus"></p>
+  <ul id="bookList"></ul>
+</aside>
+
+<aside id="settings" class="drawer hidden" aria-label="TV display settings">
+  <div class="drawerHead"><h2 data-tablet="Display">TV display</h2><button class="close">Done</button></div>
+  <p class="hint" data-tablet="Text size is set in the reading view: pause, then use the A buttons.">Changes show up on the TV right away. The preview at the bottom of this page matches it.</p>
+  <div id="settingsForm"></div>
+  <button id="resetSettings" class="ghost">Restore default look</button>
+</aside>
+
+<section id="stage" class="hidden" aria-label="Reading view">
+  <button id="stageTap" aria-label="Pause"></button>
+  <div id="stageGuides"><i class="tick t"></i><i class="tick b"></i></div>
+  <div id="stageWord"><span></span><b></b><span></span></div>
+  <div id="stageCtx"><span></span><b></b><span></span></div>
+  <div id="stageTools">
+    <button id="stageSmaller" aria-label="Smaller text">A<small>−</small></button>
+    <button id="stageLarger" aria-label="Larger text">A<small>+</small></button>
+    <button id="stageClose">Close</button>
+  </div>
+  <div id="stageHint">Paused. Tap to read.</div>
+  <div id="stageFoot"><span id="stageChapter"></span><span id="stagePct"></span><div><i id="stageBar"></i></div></div>
+</section>
+<div id="toast" class="hidden" role="status"></div>
+
+<script src="vendor/jszip.min.js"></script>
+<script src="vendor/pdf.min.js"></script>
+<script src="parsers.js"></script>
+<script src="engine.js"></script>
+<script src="stage.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

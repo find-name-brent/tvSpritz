@@ -1,0 +1,1478 @@
+{
+ "flashes": [
+  {
+   "settings": {
+    "wpm": 300,
+    "fontSize": 300,
+    "wordsPerFlash": 1,
+    "maxChars": 16,
+    "sentencePause": 2.2,
+    "commaPause": 1.5,
+    "paragraphPause": 2,
+    "rampUp": true,
+    "highlightColor": "#FF3B30",
+    "textColor": "#F2F2F2",
+    "bgColor": "#000000",
+    "font": "sans",
+    "bold": false,
+    "verticalOffset": 0,
+    "pivotPos": 45,
+    "showGuides": true,
+    "showContext": false,
+    "showProgress": true
+   },
+   "list": [
+    [
+     0,
+     1,
+     "The",
+     1,
+     400
+    ],
+    [
+     1,
+     2,
+     "Test",
+     1,
+     350
+    ],
+    [
+     2,
+     3,
+     "Book",
+     1,
+     900
+    ],
+    [
+     3,
+     4,
+     "It",
+     1,
+     250
+    ],
+    [
+     4,
+     5,
+     "was",
+     1,
+     200
+    ],
+    [
+     5,
+     6,
+     "a",
+     0,
+     200
+    ],
+    [
+     6,
+     7,
+     "bright",
+     2,
+     200
+    ],
+    [
+     7,
+     8,
+     "cold",
+     1,
+     200
+    ],
+    [
+     8,
+     9,
+     "day",
+     1,
+     200
+    ],
+    [
+     9,
+     10,
+     "in",
+     1,
+     200
+    ],
+    [
+     10,
+     11,
+     "April,",
+     1,
+     300
+    ],
+    [
+     11,
+     12,
+     "and",
+     1,
+     200
+    ],
+    [
+     12,
+     13,
+     "the",
+     1,
+     200
+    ],
+    [
+     13,
+     14,
+     "clocks",
+     2,
+     200
+    ],
+    [
+     14,
+     15,
+     "were",
+     1,
+     200
+    ],
+    [
+     15,
+     16,
+     "striking",
+     2,
+     200
+    ],
+    [
+     16,
+     17,
+     "thirteen.",
+     2,
+     448
+    ],
+    [
+     17,
+     18,
+     "Nobody",
+     2,
+     200
+    ],
+    [
+     18,
+     19,
+     "noticed.",
+     2,
+     440
+    ],
+    [
+     19,
+     20,
+     "The",
+     1,
+     200
+    ],
+    [
+     20,
+     21,
+     "streets",
+     2,
+     200
+    ],
+    [
+     21,
+     22,
+     "were",
+     1,
+     200
+    ],
+    [
+     22,
+     23,
+     "quiet;",
+     1,
+     300
+    ],
+    [
+     23,
+     24,
+     "the",
+     1,
+     200
+    ],
+    [
+     24,
+     25,
+     "wind",
+     1,
+     200
+    ],
+    [
+     25,
+     26,
+     "was",
+     1,
+     200
+    ],
+    [
+     26,
+     27,
+     "not.",
+     1,
+     840
+    ],
+    [
+     27,
+     28,
+     "\"Are",
+     2,
+     200
+    ],
+    [
+     28,
+     29,
+     "you",
+     1,
+     200
+    ],
+    [
+     29,
+     30,
+     "there?\"",
+     1,
+     440
+    ],
+    [
+     30,
+     31,
+     "she",
+     1,
+     200
+    ],
+    [
+     31,
+     32,
+     "asked.",
+     1,
+     440
+    ],
+    [
+     32,
+     33,
+     "Nobody",
+     2,
+     200
+    ],
+    [
+     33,
+     34,
+     "answered.",
+     2,
+     848
+    ],
+    [
+     34,
+     35,
+     "Supercalifragil-",
+     4,
+     180
+    ],
+    [
+     34,
+     35,
+     "isticexpialidoc-",
+     4,
+     180
+    ],
+    [
+     34,
+     35,
+     "ious",
+     1,
+     180
+    ],
+    [
+     35,
+     36,
+     "was",
+     1,
+     200
+    ],
+    [
+     36,
+     37,
+     "the",
+     1,
+     200
+    ],
+    [
+     37,
+     38,
+     "word",
+     1,
+     200
+    ],
+    [
+     38,
+     39,
+     "of",
+     1,
+     200
+    ],
+    [
+     39,
+     40,
+     "the",
+     1,
+     200
+    ],
+    [
+     40,
+     41,
+     "day.",
+     1,
+     440
+    ],
+    [
+     41,
+     42,
+     "Mr.",
+     1,
+     440
+    ],
+    [
+     42,
+     43,
+     "Jones",
+     1,
+     200
+    ],
+    [
+     43,
+     44,
+     "disagreed,",
+     2,
+     316
+    ],
+    [
+     44,
+     45,
+     "but",
+     1,
+     200
+    ],
+    [
+     45,
+     46,
+     "only",
+     1,
+     200
+    ],
+    [
+     46,
+     47,
+     "a",
+     0,
+     200
+    ],
+    [
+     47,
+     48,
+     "little",
+     2,
+     200
+    ],
+    [
+     48,
+     49,
+     "—",
+     0,
+     300
+    ],
+    [
+     49,
+     50,
+     "he",
+     1,
+     200
+    ],
+    [
+     50,
+     51,
+     "had",
+     1,
+     200
+    ],
+    [
+     51,
+     52,
+     "other",
+     1,
+     200
+    ],
+    [
+     52,
+     53,
+     "things",
+     2,
+     200
+    ],
+    [
+     53,
+     54,
+     "on",
+     1,
+     200
+    ],
+    [
+     54,
+     55,
+     "his",
+     1,
+     200
+    ],
+    [
+     55,
+     56,
+     "mind…",
+     1,
+     840
+    ],
+    [
+     56,
+     57,
+     "The",
+     1,
+     200
+    ],
+    [
+     57,
+     58,
+     "end.",
+     1,
+     840
+    ]
+   ]
+  },
+  {
+   "settings": {
+    "wpm": 430,
+    "fontSize": 300,
+    "wordsPerFlash": 3,
+    "maxChars": 20,
+    "sentencePause": 2.2,
+    "commaPause": 1.5,
+    "paragraphPause": 2,
+    "rampUp": true,
+    "highlightColor": "#FF3B30",
+    "textColor": "#F2F2F2",
+    "bgColor": "#000000",
+    "font": "sans",
+    "bold": false,
+    "verticalOffset": 0,
+    "pivotPos": 45,
+    "showGuides": true,
+    "showContext": false,
+    "showProgress": true
+   },
+   "list": [
+    [
+     0,
+     3,
+     "The Test Book",
+     4,
+     1311
+    ],
+    [
+     3,
+     6,
+     "It was a",
+     3,
+     659
+    ],
+    [
+     6,
+     9,
+     "bright cold day",
+     5,
+     565
+    ],
+    [
+     9,
+     12,
+     "in April, and",
+     4,
+     470
+    ],
+    [
+     12,
+     15,
+     "the clocks were",
+     5,
+     376
+    ],
+    [
+     15,
+     17,
+     "striking thirteen.",
+     5,
+     423
+    ],
+    [
+     17,
+     19,
+     "Nobody noticed.",
+     4,
+     418
+    ],
+    [
+     19,
+     22,
+     "The streets were",
+     5,
+     376
+    ],
+    [
+     22,
+     25,
+     "quiet; the wind",
+     5,
+     376
+    ],
+    [
+     25,
+     27,
+     "was not.",
+     2,
+     697
+    ],
+    [
+     27,
+     30,
+     "\"Are you there?\"",
+     5,
+     544
+    ],
+    [
+     30,
+     32,
+     "she asked.",
+     4,
+     418
+    ],
+    [
+     32,
+     34,
+     "Nobody answered.",
+     5,
+     702
+    ],
+    [
+     34,
+     35,
+     "Supercalifragilisti-",
+     4,
+     125
+    ],
+    [
+     34,
+     35,
+     "cexpialidocious",
+     4,
+     125
+    ],
+    [
+     35,
+     38,
+     "was the word",
+     4,
+     376
+    ],
+    [
+     38,
+     41,
+     "of the day.",
+     3,
+     544
+    ],
+    [
+     41,
+     42,
+     "Mr.",
+     1,
+     306
+    ],
+    [
+     42,
+     45,
+     "Jones disagreed, but",
+     7,
+     386
+    ],
+    [
+     45,
+     48,
+     "only a little",
+     5,
+     376
+    ],
+    [
+     48,
+     51,
+     "— he had",
+     5,
+     376
+    ],
+    [
+     51,
+     54,
+     "other things on",
+     6,
+     376
+    ],
+    [
+     54,
+     56,
+     "his mind…",
+     2,
+     697
+    ],
+    [
+     56,
+     58,
+     "The end.",
+     2,
+     697
+    ]
+   ]
+  },
+  {
+   "settings": {
+    "wpm": 777,
+    "fontSize": 300,
+    "wordsPerFlash": 8,
+    "maxChars": 60,
+    "sentencePause": 2.2,
+    "commaPause": 1.5,
+    "paragraphPause": 2,
+    "rampUp": false,
+    "highlightColor": "#FF3B30",
+    "textColor": "#F2F2F2",
+    "bgColor": "#000000",
+    "font": "sans",
+    "bold": false,
+    "verticalOffset": 0,
+    "pivotPos": 45,
+    "showGuides": true,
+    "showContext": false,
+    "showProgress": true
+   },
+   "list": [
+    [
+     0,
+     3,
+     "The Test Book",
+     4,
+     362
+    ],
+    [
+     3,
+     11,
+     "It was a bright cold day in April,",
+     11,
+     594
+    ],
+    [
+     11,
+     17,
+     "and the clocks were striking thirteen.",
+     12,
+     512
+    ],
+    [
+     17,
+     19,
+     "Nobody noticed.",
+     4,
+     231
+    ],
+    [
+     19,
+     27,
+     "The streets were quiet; the wind was not.",
+     14,
+     803
+    ],
+    [
+     27,
+     30,
+     "\"Are you there?\"",
+     5,
+     301
+    ],
+    [
+     30,
+     32,
+     "she asked.",
+     4,
+     231
+    ],
+    [
+     32,
+     34,
+     "Nobody answered.",
+     5,
+     388
+    ],
+    [
+     34,
+     41,
+     "Supercalifragilisticexpialidocious was the word of the day.",
+     20,
+     613
+    ],
+    [
+     41,
+     42,
+     "Mr.",
+     1,
+     169
+    ],
+    [
+     42,
+     50,
+     "Jones disagreed, but only a little — he",
+     13,
+     561
+    ],
+    [
+     50,
+     56,
+     "had other things on his mind…",
+     10,
+     664
+    ],
+    [
+     56,
+     58,
+     "The end.",
+     2,
+     386
+    ]
+   ]
+  },
+  {
+   "settings": {
+    "wpm": 300,
+    "fontSize": 300,
+    "wordsPerFlash": 1,
+    "maxChars": 5,
+    "sentencePause": 2.2,
+    "commaPause": 1.5,
+    "paragraphPause": 2,
+    "rampUp": true,
+    "highlightColor": "#FF3B30",
+    "textColor": "#F2F2F2",
+    "bgColor": "#000000",
+    "font": "sans",
+    "bold": false,
+    "verticalOffset": 0,
+    "pivotPos": 45,
+    "showGuides": true,
+    "showContext": false,
+    "showProgress": true
+   },
+   "list": [
+    [
+     0,
+     1,
+     "The",
+     1,
+     400
+    ],
+    [
+     1,
+     2,
+     "Test",
+     1,
+     350
+    ],
+    [
+     2,
+     3,
+     "Book",
+     1,
+     900
+    ],
+    [
+     3,
+     4,
+     "It",
+     1,
+     250
+    ],
+    [
+     4,
+     5,
+     "was",
+     1,
+     200
+    ],
+    [
+     5,
+     6,
+     "a",
+     0,
+     200
+    ],
+    [
+     6,
+     7,
+     "brig-",
+     1,
+     180
+    ],
+    [
+     6,
+     7,
+     "ht",
+     1,
+     180
+    ],
+    [
+     7,
+     8,
+     "cold",
+     1,
+     200
+    ],
+    [
+     8,
+     9,
+     "day",
+     1,
+     200
+    ],
+    [
+     9,
+     10,
+     "in",
+     1,
+     200
+    ],
+    [
+     10,
+     11,
+     "Apri-",
+     1,
+     180
+    ],
+    [
+     10,
+     11,
+     "l,",
+     0,
+     280
+    ],
+    [
+     11,
+     12,
+     "and",
+     1,
+     200
+    ],
+    [
+     12,
+     13,
+     "the",
+     1,
+     200
+    ],
+    [
+     13,
+     14,
+     "cloc-",
+     1,
+     180
+    ],
+    [
+     13,
+     14,
+     "ks",
+     1,
+     180
+    ],
+    [
+     14,
+     15,
+     "were",
+     1,
+     200
+    ],
+    [
+     15,
+     16,
+     "stri-",
+     1,
+     180
+    ],
+    [
+     15,
+     16,
+     "king",
+     1,
+     180
+    ],
+    [
+     16,
+     17,
+     "thir-",
+     1,
+     180
+    ],
+    [
+     16,
+     17,
+     "teen.",
+     1,
+     420
+    ],
+    [
+     17,
+     18,
+     "Nobo-",
+     1,
+     180
+    ],
+    [
+     17,
+     18,
+     "dy",
+     1,
+     180
+    ],
+    [
+     18,
+     19,
+     "noti-",
+     1,
+     180
+    ],
+    [
+     18,
+     19,
+     "ced.",
+     1,
+     420
+    ],
+    [
+     19,
+     20,
+     "The",
+     1,
+     200
+    ],
+    [
+     20,
+     21,
+     "stre-",
+     1,
+     180
+    ],
+    [
+     20,
+     21,
+     "ets",
+     1,
+     180
+    ],
+    [
+     21,
+     22,
+     "were",
+     1,
+     200
+    ],
+    [
+     22,
+     23,
+     "quie-",
+     1,
+     180
+    ],
+    [
+     22,
+     23,
+     "t;",
+     0,
+     280
+    ],
+    [
+     23,
+     24,
+     "the",
+     1,
+     200
+    ],
+    [
+     24,
+     25,
+     "wind",
+     1,
+     200
+    ],
+    [
+     25,
+     26,
+     "was",
+     1,
+     200
+    ],
+    [
+     26,
+     27,
+     "not.",
+     1,
+     840
+    ],
+    [
+     27,
+     28,
+     "\"Are",
+     2,
+     200
+    ],
+    [
+     28,
+     29,
+     "you",
+     1,
+     200
+    ],
+    [
+     29,
+     30,
+     "ther-",
+     1,
+     180
+    ],
+    [
+     29,
+     30,
+     "e?\"",
+     0,
+     420
+    ],
+    [
+     30,
+     31,
+     "she",
+     1,
+     200
+    ],
+    [
+     31,
+     32,
+     "aske-",
+     1,
+     180
+    ],
+    [
+     31,
+     32,
+     "d.",
+     0,
+     420
+    ],
+    [
+     32,
+     33,
+     "Nobo-",
+     1,
+     180
+    ],
+    [
+     32,
+     33,
+     "dy",
+     1,
+     180
+    ],
+    [
+     33,
+     34,
+     "answ-",
+     1,
+     180
+    ],
+    [
+     33,
+     34,
+     "ered.",
+     1,
+     820
+    ],
+    [
+     34,
+     35,
+     "Supe-",
+     1,
+     180
+    ],
+    [
+     34,
+     35,
+     "rcal-",
+     1,
+     180
+    ],
+    [
+     34,
+     35,
+     "ifra-",
+     1,
+     180
+    ],
+    [
+     34,
+     35,
+     "gili-",
+     1,
+     180
+    ],
+    [
+     34,
+     35,
+     "stic-",
+     1,
+     180
+    ],
+    [
+     34,
+     35,
+     "expi-",
+     1,
+     180
+    ],
+    [
+     34,
+     35,
+     "alid-",
+     1,
+     180
+    ],
+    [
+     34,
+     35,
+     "ocio-",
+     1,
+     180
+    ],
+    [
+     34,
+     35,
+     "us",
+     1,
+     180
+    ],
+    [
+     35,
+     36,
+     "was",
+     1,
+     200
+    ],
+    [
+     36,
+     37,
+     "the",
+     1,
+     200
+    ],
+    [
+     37,
+     38,
+     "word",
+     1,
+     200
+    ],
+    [
+     38,
+     39,
+     "of",
+     1,
+     200
+    ],
+    [
+     39,
+     40,
+     "the",
+     1,
+     200
+    ],
+    [
+     40,
+     41,
+     "day.",
+     1,
+     440
+    ],
+    [
+     41,
+     42,
+     "Mr.",
+     1,
+     440
+    ],
+    [
+     42,
+     43,
+     "Jones",
+     1,
+     200
+    ],
+    [
+     43,
+     44,
+     "disa-",
+     1,
+     180
+    ],
+    [
+     43,
+     44,
+     "gree-",
+     1,
+     180
+    ],
+    [
+     43,
+     44,
+     "d,",
+     0,
+     280
+    ],
+    [
+     44,
+     45,
+     "but",
+     1,
+     200
+    ],
+    [
+     45,
+     46,
+     "only",
+     1,
+     200
+    ],
+    [
+     46,
+     47,
+     "a",
+     0,
+     200
+    ],
+    [
+     47,
+     48,
+     "litt-",
+     1,
+     180
+    ],
+    [
+     47,
+     48,
+     "le",
+     1,
+     180
+    ],
+    [
+     48,
+     49,
+     "—",
+     0,
+     300
+    ],
+    [
+     49,
+     50,
+     "he",
+     1,
+     200
+    ],
+    [
+     50,
+     51,
+     "had",
+     1,
+     200
+    ],
+    [
+     51,
+     52,
+     "other",
+     1,
+     200
+    ],
+    [
+     52,
+     53,
+     "thin-",
+     1,
+     180
+    ],
+    [
+     52,
+     53,
+     "gs",
+     1,
+     180
+    ],
+    [
+     53,
+     54,
+     "on",
+     1,
+     200
+    ],
+    [
+     54,
+     55,
+     "his",
+     1,
+     200
+    ],
+    [
+     55,
+     56,
+     "mind…",
+     1,
+     840
+    ],
+    [
+     56,
+     57,
+     "The",
+     1,
+     200
+    ],
+    [
+     57,
+     58,
+     "end.",
+     1,
+     840
+    ]
+   ]
+  }
+ ],
+ "samples": [
+  {
+   "raw": "Hello,   world!  This is\ta test.",
+   "normalized": "Hello, world! This is a test.",
+   "tokens": [
+    "Hello,",
+    "world!",
+    "This",
+    "is",
+    "a",
+    "test."
+   ]
+  },
+  {
+   "raw": "“Quoted,” she said — and left…   Then: non-breaking thin　ideographic.",
+   "normalized": "“Quoted,” she said — and left… Then: non-breaking thin ideographic.",
+   "tokens": [
+    "“Quoted,”",
+    "she",
+    "said",
+    "—",
+    "and",
+    "left…",
+    "Then:",
+    "non-breaking",
+    "thin",
+    "ideographic."
+   ]
+  },
+  {
+   "raw": "  leading and trailing  ",
+   "normalized": "leading and trailing",
+   "tokens": [
+    "leading",
+    "and",
+    "trailing"
+   ]
+  },
+  {
+   "raw": "Mr. Smith went to Washington. He said \"Hi!\" (Then he left.)",
+   "normalized": "Mr. Smith went to Washington. He said \"Hi!\" (Then he left.)",
+   "tokens": [
+    "Mr.",
+    "Smith",
+    "went",
+    "to",
+    "Washington.",
+    "He",
+    "said",
+    "\"Hi!\"",
+    "(Then",
+    "he",
+    "left.)"
+   ]
+  },
+  {
+   "raw": "supercalifragilisticexpialidocious antidisestablishmentarianism",
+   "normalized": "supercalifragilisticexpialidocious antidisestablishmentarianism",
+   "tokens": [
+    "supercalifragilisticexpialidocious",
+    "antidisestablishmentarianism"
+   ]
+  },
+  {
+   "raw": "line\nbreaks\r\nand separators﻿bom",
+   "normalized": "line breaks and separators bom",
+   "tokens": [
+    "line",
+    "breaks",
+    "and",
+    "separators",
+    "bom"
+   ]
+  },
+  {
+   "raw": "",
+   "normalized": "",
+   "tokens": []
+  },
+  {
+   "raw": "Ünïcödé wörds — naïve café; résumé: déjà-vu.",
+   "normalized": "Ünïcödé wörds — naïve café; résumé: déjà-vu.",
+   "tokens": [
+    "Ünïcödé",
+    "wörds",
+    "—",
+    "naïve",
+    "café;",
+    "résumé:",
+    "déjà-vu."
+   ]
+  }
+ ],
+ "book": {
+  "chapters": [
+   {
+    "title": "Start",
+    "paragraphs": [
+     "The Test Book"
+    ]
+   },
+   {
+    "title": "Chapter 1",
+    "paragraphs": [
+     "It was a bright cold day in April, and the clocks were striking thirteen. Nobody noticed. The streets were quiet; the wind was not.",
+     "\"Are you there?\" she asked. Nobody answered."
+    ]
+   },
+   {
+    "title": "Chapter 2",
+    "paragraphs": [
+     "Supercalifragilisticexpialidocious was the word of the day. Mr. Jones disagreed, but only a little — he had other things on his mind…",
+     "The end."
+    ]
+   }
+  ],
+  "total": 58
+ }
+}
